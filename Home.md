@@ -1,3 +1,3 @@
 Welcome to the qBittorrent WebUI wiki!
 
-[How to use this custom WebUI](#how-to-use-this-custom-webui)
+[How to use this custom WebUI](/aminpaks/qbittorrent-web-ui/wiki/How-to-use-this-custom-WebUI)
