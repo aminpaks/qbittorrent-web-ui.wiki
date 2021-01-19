@@ -1,5 +1,3 @@
-# How to use this custom WebUI
-
 This is an alternative qBittorrent WebUI, read more about it [here](https://github.com/qbittorrent/qBittorrent/wiki/Alternate-WebUI-usage).
 
 To install this custom WebUI follow steps below:
